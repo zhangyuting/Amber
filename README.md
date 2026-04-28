@@ -59,7 +59,7 @@ Press `/` to search, `?` for keyboard shortcuts, `Esc` to clear.
 There is **no `npm install`, no build step, no toolchain.** The repo is plain HTML/CSS/ES2020 JavaScript plus vendored dependencies.
 
 ```bash
-git clone https://github.com/zhangyuting/amber.git
+git clone https://github.com/zhangyuting/Amber.git
 cd amber
 python3 -m http.server 8765
 # Open http://localhost:8765

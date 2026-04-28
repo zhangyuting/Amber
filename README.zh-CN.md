@@ -61,7 +61,7 @@
 **没有 `npm install`，没有构建步骤，没有工具链**。整个仓库就是普通的 HTML/CSS/ES2020 JavaScript，加上 vendor 依赖。
 
 ```bash
-git clone https://github.com/zhangyuting/amber.git
+git clone https://github.com/zhangyuting/Amber.git
 cd amber
 python3 -m http.server 8765
 # 打开 http://localhost:8765
