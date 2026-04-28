@@ -2,12 +2,15 @@
 
 <img src="docs/banner.svg" alt="Amber — 让对话比账号活得更久" width="720" />
 
+[![在线体验](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-amber--claude.pages.dev-c96442)](https://amber-claude.pages.dev/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-c96442.svg)](LICENSE)
 [![无构建步骤](https://img.shields.io/badge/build-none-c96442)](#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
 [![100%25 客户端](https://img.shields.io/badge/runtime-browser--only-c96442)](#%E9%9A%90%E7%A7%81)
 [![语言](https://img.shields.io/badge/i18n-EN%20%C2%B7%20%E4%B8%AD%E6%96%87-c96442)](#)
 
 [English](./README.md) · **简体中文**
+
+### → [amber-claude.pages.dev](https://amber-claude.pages.dev/)
 
 </div>
 
@@ -17,7 +20,7 @@
 
 为账号被封禁、删除或冻结的那一天准备：把 `.zip` 拖进去，你的存档就在那里。
 
-> 还没拿到自己的导出？把拖放区旁边那个 **`amber-demo.zip`** 卡片拖到拖放区，Amber 会加载一份手写的演示数据——在 Claude 真的把你的导出发到邮箱之前，你就能先体验产品。
+> **还没有自己的导出？** 直接打开 [amber-claude.pages.dev](https://amber-claude.pages.dev/)，把拖放区旁边那张 **`amber-demo.zip`** 卡片拖到拖放区，Amber 立刻加载演示数据——无需注册，无需登录。
 
 ## 主要特性
 
@@ -37,11 +40,11 @@
 
 ## 怎么试
 
-### 🧪 演示模式（不需要自己的 zip）
+**[→ 打开 amber-claude.pages.dev](https://amber-claude.pages.dev/)** — 无需安装，无需登录。
 
-欢迎页面在拖放区旁边有一张倾斜的 **`amber-demo.zip`** 卡片。把它拖到拖放区即可加载一份手写的演示导出——其中覆盖了 Markdown、数学公式、代码、思考过程、Artifacts、沙盒可视化、图表、文件编辑历史、项目与记忆等所有典型场景。**演示内容会跟随页面语言**：先把页面切换到中文，再拖那个卡片，Amber 加载的就是中文版演示。
+### 🧪 演示模式（不需要自己的导出）
 
-> 触屏设备上可以直接点击卡片加载（拖动在手机上不太好操作）；桌面端是「拖到拖放区」的交互——这正是那张倾斜卡片配着箭头的视觉所暗示的动作。
+欢迎页面在拖放区旁边有一张倾斜的 **`amber-demo.zip`** 卡片。把它拖到拖放区（手机上直接点击）即可加载一份手写的演示——覆盖了 Markdown、数学公式、代码、思考过程、Artifacts、沙盒可视化、图表、文件编辑历史、项目与记忆等所有典型场景。**演示内容会跟随页面语言**：先把页面切换到中文，再拖那个卡片，加载的就是中文版演示。
 
 ### 📥 用自己的导出
 

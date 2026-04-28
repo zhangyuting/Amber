@@ -2,12 +2,15 @@
 
 <img src="docs/banner.svg" alt="Amber — outlast your account" width="720" />
 
+[![Live demo](https://img.shields.io/badge/live%20demo-amber--claude.pages.dev-c96442)](https://amber-claude.pages.dev/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-c96442.svg)](LICENSE)
 [![No build step](https://img.shields.io/badge/build-none-c96442)](#quick-start)
 [![100% client-side](https://img.shields.io/badge/runtime-browser--only-c96442)](#privacy)
 [![Languages](https://img.shields.io/badge/i18n-EN%20%C2%B7%20%E4%B8%AD%E6%96%87-c96442)](#)
 
 **English** · [简体中文](./README.zh-CN.md)
+
+### → [amber-claude.pages.dev](https://amber-claude.pages.dev/)
 
 </div>
 
@@ -17,7 +20,7 @@
 
 It's built for the day your Claude account is suspended, banned, or deleted: drop the `.zip` in, and your archive is right there.
 
-> Try it now without your own export — drag the **`amber-demo.zip`** card next to the dropzone onto the dropzone, and Amber will load a hand-crafted demo so you can feel the product before Claude emails your real export.
+> **No export yet?** Open [amber-claude.pages.dev](https://amber-claude.pages.dev/) and drag the **`amber-demo.zip`** card onto the dropzone — Amber loads a hand-crafted demo instantly, no sign-in required.
 
 ## Highlights
 
@@ -37,14 +40,16 @@ It's built for the day your Claude account is suspended, banned, or deleted: dro
 
 ## Try it
 
-### 🧪 Demo mode (no zip needed)
+**[→ Open amber-claude.pages.dev](https://amber-claude.pages.dev/)** — no install, no sign-in.
 
-The welcome screen shows a small tilted **`amber-demo.zip`** card next to the dropzone. Drag it onto the dropzone (or tap, on touch devices) to load a hand-crafted demo export — markdown, math, code, thinking blocks, artifacts, a sandboxed visualization, a chart, a file-edit history, and project + memory examples. **The demo content tracks the page language**: switch the page to 中文 first and the same drop will load the Chinese-language demo.
+### 🧪 Demo mode (no export needed)
+
+The welcome screen shows a small tilted **`amber-demo.zip`** card next to the dropzone. Drag it onto the dropzone (or tap on mobile) to load a hand-crafted demo — markdown, math, code, thinking blocks, artifacts, a sandboxed visualization, a chart, file-edit history, and project + memory examples. **The demo tracks the page language**: switch to 中文 first and the same drag loads the Chinese demo.
 
 ### 📥 With your own export
 
-1. Get your export from Claude: **Settings → Privacy → Export Data**. Claude emails you a download link within a few hours.
-2. Open Amber, drag the `data-…batch-0000.zip` onto the dropzone (or click to browse).
+1. Get your export from Claude: **Settings → Privacy → Export Data**. Claude emails a download link within a few hours.
+2. Open Amber, drag `data-…batch-0000.zip` onto the dropzone (or click to browse).
 3. Use the sidebar tabs:
    - **Chats** — every conversation, sorted by recency
    - **Projects** — system prompts and uploaded documents
