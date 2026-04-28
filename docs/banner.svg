@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" width="720" height="220" role="img" aria-label="Amber — outlast your account">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eaa17b"/>
+      <stop offset="0.55" stop-color="#d4734f"/>
+      <stop offset="1" stop-color="#a4482a"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0.32" cy="0.28" r="0.6">
+      <stop stop-color="#fff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fdfaf3"/>
+      <stop offset="1" stop-color="#f6efde"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="220" rx="16" fill="url(#bg)"/>
+
+  <!-- Logo block -->
+  <g transform="translate(64, 56)">
+    <rect width="108" height="108" rx="24" fill="url(#g)"/>
+    <rect width="108" height="108" rx="24" fill="url(#shine)"/>
+    <text x="54" y="80" text-anchor="middle"
+          font-family="Charter, 'Iowan Old Style', 'Source Serif 4', Georgia, serif"
+          font-size="64" font-style="italic" font-weight="500"
+          fill="#fff" letter-spacing="-0.5">a</text>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="208" y="118"
+        font-family="Charter, 'Iowan Old Style', Georgia, serif"
+        font-style="italic" font-size="78" font-weight="500"
+        fill="#1f1d1a" letter-spacing="-2">Amber</text>
+
+  <!-- Tagline -->
+  <text x="210" y="156"
+        font-family="Charter, 'Iowan Old Style', Georgia, serif"
+        font-size="22" fill="#6b6962" letter-spacing="-0.3">Outlast your account.</text>
+
+  <!-- Subtitle -->
+  <text x="210" y="184"
+        font-family="-apple-system, 'Inter', 'Helvetica Neue', sans-serif"
+        font-size="14" fill="#9a978f">A local, open-source viewer for your Claude.ai data exports.</text>
+</svg>

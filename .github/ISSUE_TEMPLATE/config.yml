@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question / discussion
+    url: https://github.com/zhangyuting/amber/discussions
+    about: For open-ended questions, hit Discussions instead of opening an issue.

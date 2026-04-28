@@ -1,0 +1,19 @@
+# Your actual Claude exports — don't commit them.
+# (The bundled demo zips amber-demo-*.zip are intentionally NOT matched
+# by these globs and *should* be committed.)
+data-*.zip
+*.export.zip
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Python (scripts/build_demo_zip.py)
+__pycache__/
+*.pyc
+
+# Claude Code local config
+.claude/

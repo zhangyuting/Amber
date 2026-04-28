@@ -1,0 +1,26 @@
+# Cloudflare Pages reads this file and adds these headers to responses.
+# (GitHub Pages ignores it, which is fine — the meta CSP in index.html still applies.)
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; connect-src 'self'; frame-src 'self'; child-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; frame-ancestors 'none';
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+  X-Permitted-Cross-Domain-Policies: none
+
+# Fonts: long cache (filenames don't change unless we bump KaTeX version)
+/vendor/katex/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Vendored libraries: long cache
+/vendor/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Demo export zips: regenerated only when scripts/build_demo_zip.py changes,
+# so a day of caching is plenty and `must-revalidate` keeps fresh deploys honest.
+/amber-demo-*.zip
+  Cache-Control: public, max-age=86400, must-revalidate
